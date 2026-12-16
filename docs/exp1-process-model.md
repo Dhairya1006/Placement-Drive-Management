@@ -33,7 +33,7 @@ Ratings use a scale of 1 (low) to 5 (high).
 - **Requirement clarity (3/5):** The main workflow of publishing drives and accepting applications is clear, but detailed eligibility combinations, backlogs, branch-specific rules and exceptions need confirmation.
 - **Expected requirement change (4/5):** Company-specific criteria, recruitment policies, application deadlines and interview-round structures may change during the semester as users review the system.
 - **Technical risk (4/5):** Eligibility evaluation must correctly handle multiple conditions, and the system must keep application status and interview-round results consistent when several users update them.
-- **Need for early delivery (4/5):** An early working version of drive publication, eligibility checking and student applications would allow the team to validate the central workflow before implementing advanced round management.
+- **Need for early delivery (4/5):** An early working version of drive publication, eligibility checking and student applications would allow the student to validate the central workflow before implementing advanced round management.
 - **Availability of users for feedback (4/5):** Students can review the application flow, while peers or faculty can provide feedback from the perspective of company HR and placement staff.
 - **Need for formal documentation or compliance (4/5):** Eligibility decisions, application status and selection outcomes should be documented clearly so that the process is understandable and traceable.
 
@@ -69,7 +69,7 @@ The criteria weights total 100. Each model receives a score from 1 (poor fit) to
 - **Spiral:** (20×4 + 15×2 + 15×3 + 20×5 + 20×4 + 10×2) ÷ 100 = 355 ÷ 100 = **3.55**
 - **Scrum:** (20×5 + 15×5 + 15×5 + 20×4 + 20×3 + 10×4) ÷ 100 = 430 ÷ 100 = **4.30**
 
-The scores are reasoned estimates for this project and should be reviewed by the project team before submission. The spreadsheet supplied with this report contains the same matrix and formula-based weighted totals.
+These scores are reasoned estimates for this individual project and have been evaluated by the student. The spreadsheet supplied with this report contains the same matrix and formula-based weighted totals.
 
 ## 6. Selected Model and Justification
 
