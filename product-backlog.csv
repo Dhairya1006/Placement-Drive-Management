@@ -1,0 +1,13 @@
+ID,Role,User Story,Priority,Status
+US-01,Student,"As a student, I want to create an account so that I can access placement drives.",High,Backlog
+US-02,Student,"As a student, I want to maintain my academic profile so that eligibility can be checked.",High,Backlog
+US-03,Student,"As a student, I want to browse published placement drives so that I can find opportunities.",High,Backlog
+US-04,Student,"As a student, I want to see whether I meet a drive's eligibility criteria before applying.",High,Backlog
+US-05,Student,"As a student, I want to apply to an eligible drive so that my application is recorded.",High,Backlog
+US-06,Company HR,"As company HR, I want to submit drive details and eligibility criteria so that the placement team can review them.",High,Backlog
+US-07,Placement Officer,"As a placement officer, I want to review and approve drive details so that only verified drives are published.",High,Backlog
+US-08,Company HR,"As company HR, I want to view applicants who satisfy the eligibility criteria so that I can shortlist candidates.",High,Backlog
+US-09,Company HR,"As company HR, I want to define multiple interview rounds so that the recruitment stages are organised.",Medium,Backlog
+US-10,Placement Officer,"As a placement officer, I want to publish interview schedules so that students know when to attend.",High,Backlog
+US-11,Company HR,"As company HR, I want to record round-wise results so that candidate progress is tracked.",Medium,Backlog
+US-12,External Notification Service,"As the notification service, I want to send application and interview updates so that students receive timely information.",Medium,Backlog
